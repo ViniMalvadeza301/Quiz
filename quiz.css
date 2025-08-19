@@ -1,0 +1,145 @@
+/* Reseta margens e padding */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Definindo as cores principais do tema */
+:root {
+    --primary-color: #4A90E2;  /* Azul (relacionado ao JS) */
+    --secondary-color: #28A745; /* Verde */
+    --background-color: #F7F7F7; /* Fundo claro */
+    --card-bg: #1E1E1E; /* Cor do fundo das seções */
+    --text-color: #FFFFFF;  /* Texto branco */
+    --hover-color: #FFC107;  /* Amarelo para hover */
+    --label-color: #F1F1F1; /* Cor do texto das respostas */
+}
+
+/* Estilo para o nav */
+ul {
+    list-style: none;
+    background-color: yellowgreen;
+    padding: 10px;
+    text-align: center;
+    font-size: 18px;
+}
+
+li {
+    display: inline-block;
+    margin-right: 20px;
+}
+
+a {
+    text-decoration: none;
+    color: var(--text-color);
+    font-weight: bold;
+    transition: color 0.3s ease-in-out;
+}
+
+a:hover {
+    color: var(--hover-color);
+}
+
+/* Estilo para as seções */
+section {
+    background-color: var(--card-bg);
+    color: var(--text-color);
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+.responder {
+    font-size: 18px;
+    font-style: italic;
+    text-align: center;
+    color: white !important;
+}
+
+/* Estilo para o conteúdo principal */
+main {
+    padding: 40px 10%;
+    background-color: var(--background-color);
+}
+
+/* Estilo para os questionários */
+p {
+    font-size: 16px;
+    color: var(--card-bg);
+    margin-bottom: 10px;
+}
+
+/* Ajuste para os inputs de radio e labels para ficarem na mesma linha */
+input[type="radio"] {
+    margin-right: 10px;
+    vertical-align: middle; /* Alinha o radio com o texto */
+}
+
+label {
+    font-size: 16px;
+    color: black;
+    display: inline-block; /* Faz o label ficar na mesma linha do radio */
+    margin-bottom: 10px;
+    margin-left: 10px; /* Espaçamento entre o radio e a resposta */
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+label:hover {
+    color: var(--primary-color); /* Cor ao passar o mouse */
+}
+
+/* Estilo para o botão de envio */
+button {
+    display: inline-block;
+    padding: 15px 40px;
+    background-color: var(--secondary-color);
+    color: var(--text-color);
+    border-radius: 25px;
+    border: none;
+    font-size: 18px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-align: center;
+    text-decoration: none;
+    margin-top: 20px;
+}
+
+button:hover {
+    background-color: var(--hover-color);
+    transform: scale(1.1);
+}
+
+button a {
+    text-decoration: none;
+    color: var(--text-color);
+}
+
+/* Estilo para o rodapé */
+footer {
+    background-color: yellowgreen;
+    color: var(--text-color);
+    padding: 15px 0;
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+    border-top: 3px solid var(--card-bg);
+}
+
+footer a {
+    text-decoration: none;
+    color: var(--text-color);
+}
+
+footer a:hover {
+    color: var(--hover-color);
+}
+
+/* Estilo para os títulos do quiz */
+h2, h3 {
+    color: var(--primary-color);
+    font-size: 24px;
+    margin-bottom: 15px;
+    text-align: center;
+}
